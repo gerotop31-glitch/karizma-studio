@@ -1,0 +1,7 @@
+streamlit
+rembg
+pillow
+opencv-python-headless
+moviepy
+numpy
+scikit-image
